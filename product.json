@@ -1,0 +1,27 @@
+[
+    {
+        "produit": "HALIB",
+        "prix": 4.0,
+        "stock": 200
+    },
+    {
+        "produit": "KHOBZ",
+        "prix": 1.0,
+        "stock": 2000
+    },
+    {
+        "produit": "HALIB",
+        "prix": 8.0,
+        "stock": 1000
+    },
+    {
+        "produit": "khobz",
+        "prix": 1.0,
+        "stock": 100
+    },
+    {
+        "produit": "DANON",
+        "prix": 5.5,
+        "stock": 60
+    }
+]
